@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "dark",
+  "version": "0.2.1",
+  "description": "🕶️",
+  "permissions": ["scripting", "tabs", "activeTab", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "@darkness-by-doomsauce"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "type": "module"
+  },
+  "action": {
+    "default_title": "lights out"
+  },
+  "commands": {
+    "lights_out": {
+      "suggested_key": {
+        "default": "Ctrl+Alt+D",
+        "mac": "MacCtrl+Alt+D"
+      },
+      "description": "🕶️"
+    }
+  }
+}
